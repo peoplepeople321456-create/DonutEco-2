@@ -1,0 +1,37 @@
+name: DonutEco
+version: 1.0.0
+main: me.donuteco.DonutEco
+api-version: '1.21'
+description: Economy, homes, /sell and auction house
+commands:
+  balance:
+    aliases: [bal, money]
+    usage: /<command> [player]
+  pay:
+    usage: /<command> <player> <amount>
+  baltop:
+    aliases: [balancetop]
+    usage: /<command>
+  eco:
+    usage: /<command> <give|take|set> <player> <amount>
+  sell:
+    usage: /<command> [hand|all]
+  worth:
+    usage: /<command>
+  sethome:
+    usage: /<command> [name]
+  home:
+    usage: /<command> [name]
+  delhome:
+    usage: /<command> <name>
+  homes:
+    usage: /<command>
+  ah:
+    aliases: [auction, auctionhouse]
+    usage: /<command> [sell <price>|mine|claim]
+permissions:
+  donuteco.admin:
+    default: op
+  donuteco.home.bypass:
+    description: Skip home teleport delay
+    default: op

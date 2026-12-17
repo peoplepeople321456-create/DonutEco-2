@@ -1,0 +1,46 @@
+start-balance: 100.0
+autosave-minutes: 5
+
+homes:
+  default-max: 1          # grant more with permission donuteco.homes.<number> (e.g. donuteco.homes.5)
+  teleport-delay: 3       # seconds, 0 = instant
+
+auction:
+  max-listings: 5
+  duration-hours: 48
+  tax-percent: 5.0        # taken from the seller's earnings
+  min-price: 1
+  max-price: 1000000000000
+  broadcast: true
+
+# Sell prices PER ITEM. Add as many as you want.
+worth:
+  COBBLESTONE: 0.5
+  STONE: 1
+  DIRT: 0.2
+  SAND: 0.5
+  OAK_LOG: 2
+  COAL: 5
+  RAW_IRON: 6
+  IRON_INGOT: 10
+  RAW_GOLD: 10
+  GOLD_INGOT: 15
+  REDSTONE: 3
+  LAPIS_LAZULI: 4
+  DIAMOND: 100
+  EMERALD: 80
+  NETHERITE_INGOT: 1500
+  WHEAT: 2
+  CARROT: 2
+  POTATO: 2
+  BEETROOT: 2
+  SUGAR_CANE: 2
+  PUMPKIN: 3
+  MELON_SLICE: 1
+  BONE: 3
+  STRING: 3
+  GUNPOWDER: 6
+  ENDER_PEARL: 25
+  BLAZE_ROD: 20
+  SPIDER_EYE: 3
+  ROTTEN_FLESH: 0.5
